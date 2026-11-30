@@ -1,0 +1,6 @@
+Nights with TST: 925; with weekday: 925; with midpoint: 921 (bedtime outside 6 p.m.-6 a.m. set missing); with prior-2-night average: 797
+Baseline nights per youth: min 3, median 7
+Free-day nights (Fri/Sat): 264 of 925
+TST on free-day vs other nights: 6.87 vs 6.45 h
+Midpoint (hours after noon): mean 15.31 (1.13), range 11.86 to 19.53; free-day vs other: 15.77 vs 15.13
+Correlation of tonight's deviation with prior-2-night deviation: r = 0.16
