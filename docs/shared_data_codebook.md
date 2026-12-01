@@ -20,7 +20,7 @@
 | `female` | person | Sex | 0 = male, 1 = female |
 | `ACEs` | person | Adverse childhood experiences, parent report (count) | 0–9 |
 | `CTQ` | person | Childhood Trauma Questionnaire total, 25 clinical items (reverse-scored items recoded; prorated when one item missing) | 25–125 possible |
-| `RFQ` | person | Reflective Functioning Questionnaire total, 13 items (items 1, 3, 12 reversed; prorated when one item missing) | |
+| `RFQ` | person | Risky Families Questionnaire total, 13 items (items 1, 3, 12 reversed; prorated when one item missing) | |
 | `Loneliness` | person | UCLA Loneliness Scale total, 20 items (prorated when one item missing) | |
 | `TST_hours` | day | Actigraphy total sleep time on the night before the morning report (hours) | |
 | `vigorous_m` … `exhausted_m` | day | Morning affect items: how well each word described how the youth felt "this morning" | 0 = not at all to 4 = extremely |
