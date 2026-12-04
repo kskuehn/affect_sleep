@@ -32,6 +32,7 @@ Requires R with `brms`, `rstan`, `loo`, `dplyr`, `tidyr`, `readr`, `haven`, `lme
 | `R/00b_sleep_extras.R` | Night-level variables for 07–08: sleep relative to the baseline week, prior-2-night and 3-night averages, Friday/Saturday nights, estimated sleep midpoint | `data/derived/daily_extras.rds` (ignored), `output/00b_sleep_extras_log.txt` |
 | `R/07_sleep_regulation.R` | Single-night vs. sustained longer sleep, with sleep centred on the baseline week | `output/table_sleep_regulation.csv`, `sleep_regulation_full.csv` |
 | `R/08_freeday_timing.R` | Main within-person model adjusted for free days and sleep midpoint | `output/table_freeday_timing.csv`, `freeday_timing_full.csv` |
+| `R/09_randomized_nonlinear.R` | Main model refit with only the 42 randomized youths, and with a quadratic within-person sleep term | `output/table_randomized_nonlinear.csv`, `randomized_nonlinear_full.csv` |
 | `R/06_make_shared_data.R` | Public de-identified analytic dataset, plus a re-identification check kept private | `shared_data/`, `data/shared/` (ignored) |
 | `R/00_from_shared.R` | Rebuilds the analysis files from the de-identified dataset instead of the raw exports | `data/derived/` (ignored) |
 
